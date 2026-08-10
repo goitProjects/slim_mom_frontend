@@ -4,7 +4,7 @@
   "private": true,
   "homepage": "./",
   "dependencies": {
-    "@babel/core": "7.4.3",
+    "@babel/core": "7.29.6",
     "@svgr/webpack": "4.1.0",
     "axios": "^0.30.0",
     "babel-eslint": "10.0.1",
